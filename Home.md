@@ -1,4 +1,16 @@
 # _PROFILE: _
+<html>
+   <head>
+     <hi> welcome to my Profile
+      <p style = "font-family: comic sans;font-size:18px;font-stylebold;"
+   </head>
+
+   <body>
+      <h1> Explore my world</h1>
+      <p style = "font-family:georgia,garamond,serif;font-size:16px;font-style:italic;">
+        
+   
+   </body>
 
 ## _Name: Sarah Inwood _# 
 
