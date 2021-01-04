@@ -1,8 +1,8 @@
-# _PROFILE: _
+# PROFILE: 
 <html>
    <head>
-     <hi> welcome to my Profile
-      <p style = "font-family: comic sans;font-size:18px;font-stylebold;"
+     <hi> Welcome to my profile
+      <p style = "font-family: comic sans;font-size:22x;font-stylebold;"
    </head>
 
    <body>
@@ -12,25 +12,24 @@
    
    </body>
 
-## _Name: Sarah Inwood _# 
+## Name: Sarah Inwood 
 
-![image](https://user-images.githubusercontent.com/75964825/103434000-d0d96400-4c4e-11eb-934b-14dd71442b64.png)# /width=30
+![image](https://user-images.githubusercontent.com/75964825/103434000-d0d96400-4c4e-11eb-934b-14dd71442b64.png)
 
+### Student Number: S3886560 
 
-### _Student Number: S3886560 _
-
-### _S3886560@student.rmit.edu.au _
+### S3886560@student.rmit.edu.au 
 
 ###  
 
-### _Background: English, Irish, Scottish, Germany, Australian. _
+### Background: English, Irish, Scottish, Germany, Australian. 
 
-### _Languages spoken English _
+### Languages spoken English 
 
-### _Education:  Diploma of Business _
+### Education:  Diploma of Business 
 
-### _Certificate 111 in administration  _
+### Certificate 111 in administration  
 
-### _Fact: “I got my first computer at the age of 8. It was an IBM computer with Windows 95.” _
+### Fact: “I got my first computer at the age of 8. It was an IBM computer with Windows 95.” 
 
-### _Hobby and interests: Sports, Music, Dancing, technology, art, current affairs.  _
+### Hobby and interests: Sports, Music, Dancing, technology, art, current affairs.  
