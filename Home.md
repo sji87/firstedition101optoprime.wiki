@@ -14,7 +14,6 @@
 
 ## Name: Sarah Inwood 
 
-![image](html://user-images.githubusercontent.com/75964825/103434000-d0d96400-4c4e-11eb-934b-14dd71442b64.png)" height="24" width="48">
 
 
 ### Student Number: S3886560 
